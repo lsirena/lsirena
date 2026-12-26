@@ -1,6 +1,6 @@
 ### 你好，我是lsirena
 
-网络安全专业在读，关注静态程序分析与开源软件安全，目前参与YASA开源社区贡献与开源漏洞挖掘。
+网络空间安全专业在读，关注静态程序分析与开源软件安全，目前参与YASA开源社区贡献与开源漏洞挖掘。
 
 Cybersecurity student focused on static program analysis and open-source software security.
 
@@ -15,6 +15,8 @@ Cybersecurity student focused on static program analysis and open-source softwar
 ### 技术栈
 
 - **编程语言**：Python、C++
+- **静态分析与审计**：YASA、CodeQL、Semgrep
+- **调试与测试工具**：Burp Suite、Wireshark、GDB
 
 ### 当前目标
 
