@@ -12,6 +12,10 @@ Cybersecurity student focused on static program analysis and open-source softwar
 - **Open-Source Vulnerability Research**: Source code auditing, studying vulnerability patterns, and reproducible root-cause analysis in open-source projects.
 - **Open-Source Contribution**: Developing detection rules, improving test coverage and documentation, and submitting clean patches.
 
+### Tech Stack
+
+- **Languages**: Python, C++
+
 ### Current Goals
 
 - Contribute security checkers, fixes, and technical documentation to the YASA open-source community.
